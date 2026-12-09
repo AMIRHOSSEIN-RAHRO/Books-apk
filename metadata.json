@@ -1,0 +1,6 @@
+{
+  "name": "Digital Library",
+  "description": "A modern, minimalist personal digital library for managing and reading PDF books with global and in-book search and custom typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
